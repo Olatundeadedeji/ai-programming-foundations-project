@@ -1,1 +1,3 @@
-# ai-programming-foundations-project
+# Reproducible Patient Risk Intake Workflow
+
+This project builds a reproducible Python workflow for validating and summarizing public clinical heart failure records. It loads the UCI Heart Failure Clinical Records dataset, validates required fields, cleans records, computes descriptive patient-risk summaries, creates visualizations, and exports clean report files.This project does not diagnose patients, predict individual outcomes, recommend treatment, or replace clinical judgment.
