@@ -1,0 +1,5 @@
+Patient Risk Intake Assistant Summary
+Records analyzed: 299
+Columns after cleaning: 23
+Death event rate: 32.11%
+Scope: descriptive educational workflow only; not medical advice.
